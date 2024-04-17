@@ -49,10 +49,10 @@ https://github.com/intikhabalam/azuredevops-shared/tree/main/Azure/PowerShell/En
 
 [Azure Accelartor](https://portal.azure.com/#view/Microsoft_Azure_CreateUIDef/CustomDeploymentBlade/uri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FEnterprise-Scale%2F2024-03-08%2FeslzArm%2FeslzArm.json/uiFormDefinitionUri/https%3A%2F%2Fraw.githubusercontent.com%2FAzure%2FEnterprise-Scale%2F2024-03-08%2FeslzArm%2Feslz-portal.json)
 
+# **Videos**
 
 
-
-
+[Enterprise Scale - Community Call](https://www.youtube.com/watch?v=fs-Ussl-Vhs)
 
 
 
