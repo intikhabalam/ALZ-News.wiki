@@ -1,5 +1,7 @@
 Welcome to the ALZ-News wiki!
 
+[What is an Azure landing zone?](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/#azure-landing-zone-accelerator)
+
 # **Platform Landing Zones**
 
 [Azure landing zone Portal accelerator](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/landing-zone/#azure-landing-zone-accelerator)
